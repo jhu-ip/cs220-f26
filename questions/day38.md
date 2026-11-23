@@ -11,7 +11,12 @@ reference solutions:
 ---
 
 1. How do you pass functionality as an argument to a function in C?
+<br /><br /><br />
 2. If you template the function type, what else can you pass in as an argument to a function in C++?
+<br /><br /><br />
 3. What are two advantages of using lambdas?
+<br /><br /><br />
 4. Why is the `auto` keyword essential?
+<br /><br /><br />
 5. Why else is the `auto` keyword useful?
+<br /><br /><br />

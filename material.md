@@ -603,7 +603,7 @@ the materials for that week. Note that all weeks will be marked as "[DRAFT]" and
 </table>
 </div>
 
-<button type="button" id="week_13_toggle" class="week_control_button">Week 13 (30-Nov to 4-Dec) [DRAFT]</button>
+<button type="button" id="week_13_toggle" class="week_control_button">Week 13 (30-Nov to 4-Dec)</button>
 <div id="week_13" class="collapsible">
 <table>
   <thead>
@@ -649,7 +649,7 @@ the materials for that week. Note that all weeks will be marked as "[DRAFT]" and
 </table>
 </div>
 
-<button type="button" id="week_14_toggle" class="week_control_button">Week 14 (7-Dec to 11-Dec) [DRAFT]</button>
+<button type="button" id="week_14_toggle" class="week_control_button">Week 14 (7-Dec to 11-Dec)</button>
 <div id="week_14" class="collapsible">
 <table>
   <thead>
@@ -730,7 +730,7 @@ the materials for that week. Note that all weeks will be marked as "[DRAFT]" and
   }
 
   document.addEventListener('DOMContentLoaded', function() {
-    var active_week_id = 'week_12';
+    var active_week_id = 'week_13';
 
     var content_divs = document.getElementsByClassName("collapsible");
     for (i = 0; i < content_divs.length; i++) {
