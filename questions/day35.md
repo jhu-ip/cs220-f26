@@ -16,11 +16,11 @@ reference solutions:
 2. Why do we use exceptions?
 <br /><br /><br />
 3. What keyword is used to generate an exception?
-<br />
+<br /><br />
 What keyword indicates that the block of code may generate an exception?
-<br />
+<br /><br />
 What keyword indicates what should be done in the case of an exception?
-<br />
+<br /><br /><br />
 4. In the case of multiple matching `catch` blocks, which one catches the exception?
 <br /><br /><br />
 5. How do you get the message associated with an exception?
