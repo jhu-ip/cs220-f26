@@ -44,9 +44,10 @@ well. You must join the Gradescope course page through Canvas.
 ## News
 
 <!--
-* **April 1** — Final exam location information has been added to syllabus.
+
 -->
 
+* **December 14** — **Final exam is this Friday 12/18 at 9am in Shaffer 3**. See email/Piazza for review session info (today).
 * **November 20** — [Final Project](assign/final.html) is posted!
 * **November 20** - [HW8](https://www.gradescope.com/courses/1328799/assignments/9072044) is posted (code review for HW7).
 * **November 13** — [HW7](assign/hw7.html) is posted!
